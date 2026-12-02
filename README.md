@@ -1,6 +1,6 @@
 # ktayl-underwriting
 
-[![CI](https://github.com/andrelair-platform/ktayl-underwriting/actions/workflows/ci.yml/badge.svg)](https://github.com/andrelair-platform/ktayl-underwriting/actions/workflows/ci.yml)
+[![CI](https://github.com/KanmegneTabouguie/ktayl-underwriting/actions/workflows/ci.yml/badge.svg)](https://github.com/KanmegneTabouguie/ktayl-underwriting/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688)](https://fastapi.tiangolo.com/)
@@ -10,9 +10,7 @@
 > (ADR-001) that owns the underwriting file and, in later slices, binds risk into the live
 > `ktayl-policy-service`. This repo currently ships the **S001 workbench core**.
 
-**Product board:** https://github.com/orgs/andrelair-platform/projects/12
-**Initiative:** Insurance LOB · **Layer:** ktayl-solution IS (business context, not the certification)
-**Platform docs:** https://andrelair-platform.github.io/minicloud-platform-docs/
+**Initiative:** Insurance LOB · **Layer:** ktayl-solution IS (business context)
 
 ## The S001 slice (UW-01-S01)
 
